@@ -5,6 +5,7 @@ const projects = [
     description: "A full-featured microfinance management system for savings, loans, and member management. Built with modern technologies to streamline cooperative financial operations.",
     technologies: ["Next.js", "Node.js", "PostgreSQL", "TypeScript"],
     demoLink: "https://wazema-frontend.vercel.app/",
+    demoText: "Open Platform →",
     githubFrontend: "https://github.com/ashe0123/wazema-frontend",
     githubBackend: "https://github.com/ashe0123/wazema-backend",
     featured: true,
@@ -12,13 +13,15 @@ const projects = [
   },
   {
     id: 2,
-    title: "Coming Soon",
-    description: "Exciting new project in development. Stay tuned for updates!",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-    demoLink: "#",
-    githubFrontend: "#",
-    featured: false,
-    gradient: "from-purple-600 via-pink-500 to-red-500",
+    title: "Bamboo Paradise Hotel",
+    description: "An elegant eco-luxury hotel website featuring stunning design, room showcases, guest reviews, and booking functionality. Built with modern web technologies for an immersive user experience.",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Responsive Design"],
+    demoLink: "https://bamboo-paradise-hotel.vercel.app/",
+    demoText: "Visit Hotel →",
+    githubFrontend: "https://github.com/ashe0123/Bamboo-Paradise-Frontend",
+    githubBackend: "https://github.com/ashe0123/Bamboo-Paradise-Backend",
+    featured: true,
+    gradient: "from-green-600 via-emerald-500 to-teal-500",
   },
   {
     id: 3,
@@ -26,9 +29,10 @@ const projects = [
     description: "Another innovative project on the way. Check back soon!",
     technologies: ["React", "Node.js", "MongoDB"],
     demoLink: "#",
+    demoText: "Coming Soon",
     githubFrontend: "#",
     featured: false,
-    gradient: "from-green-600 via-emerald-500 to-teal-500",
+    gradient: "from-purple-600 via-pink-500 to-red-500",
   },
 ];
 
@@ -98,7 +102,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="flex-1 text-center px-4 py-2.5 bg-gradient-to-r from-primary to-secondary text-white rounded-xl hover:shadow-lg hover:shadow-primary/40 transition-all text-sm font-semibold group-hover:scale-105"
                     >
-                      Live Demo →
+                      {project.demoText}
                     </a>
                   )}
                   {project.githubFrontend !== "#" && (
